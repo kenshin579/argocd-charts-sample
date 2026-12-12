@@ -108,5 +108,3 @@ kubectl delete -f bootstrap/notifications.yaml
 kubectl delete -f bootstrap/application-set/appset-noti-test.yaml
 ```
 
-자세한 설계는 `docs/superpowers/specs/2026-05-15-argocd-notifications-outofsync-design.md` 참조.
-
